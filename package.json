@@ -39,10 +39,10 @@
     "pre-commit": "npx lint-staged"
   },
   "devDependencies": {
-    "eslint-config-prettier": "^10.1.8",
-    "lint-staged": "^17.6.0",
-    "markdownlint-cli2": "^0.23.3",
-    "prettier": "^3.9.9",
+    "eslint-config-prettier": "^10.1.9",
+    "lint-staged": "^17.6.3",
+    "markdownlint-cli2": "^0.24.2",
+    "prettier": "^3.10.2",
     "simple-git-hooks": "^2.14.0",
     "typescript": "^7.0.2"
   },
