@@ -39,12 +39,12 @@
     "pre-commit": "npx lint-staged"
   },
   "devDependencies": {
-    "eslint-config-prettier": "^10.1.8",
-    "lint-staged": "^17.6.0",
-    "markdownlint-cli2": "^0.23.3",
-    "prettier": "^3.9.9",
+    "eslint-config-prettier": "^10.2.0",
+    "lint-staged": "^17.7.0",
+    "markdownlint-cli2": "^0.25.0",
+    "prettier": "^3.10.3",
     "simple-git-hooks": "^2.14.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "_overrides_note": "js-yaml: markdownlint-cli2 pins 5.2.1, which is covered by GHSA-pm4m-ph32-ghv5 (high, DoS via exponential flow-collection parsing). Floor is 5.2.2; the caret lets Dependabot keep moving. Drop this once markdownlint-cli2 itself requires >=5.2.2.",
   "overrides": {
